@@ -2,8 +2,6 @@ with open("input.txt") as t:
     barcodes=t.read()
     barcodes=barcodes.splitlines()      # to be able to address every barcode with an index
 
-print("0123456789")
-print(barcodes[0])
 
 total=0
 
@@ -34,7 +32,7 @@ print("total number of instructions: ", total)
 
 # part two:
 
-giant_barcode=""                    # Python also has "".join(barcodes)
+giant_barcode=""
 for barcode_read in barcodes:
     giant_barcode+=barcode_read
 
